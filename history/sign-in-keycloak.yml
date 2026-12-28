@@ -1,7 +1,7 @@
 url: https://auth.adret.it/realms/adret/.well-known/openid-configuration
 status: up
 code: 200
-responseTime: 659
-lastUpdated: 2026-12-27T02:04:48.680Z
+responseTime: 168
+lastUpdated: 2026-12-28T02:30:28.676Z
 startTime: 2026-10-08T23:01:08.913Z
 generator: Upptime <https://github.com/upptime/upptime>
